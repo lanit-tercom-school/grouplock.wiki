@@ -170,3 +170,21 @@ else {
     }
 }
 ```
+## 4.4. Оператор switch
+ Пример использования оператора ``` switch ``` с правильным форматированием:
+```c++
+switch (key) {
+    case KEY_BS: {
+        if (--me->ctr == 0) {
+            me->ctr = PERIOD;
+        }
+        break;
+    }
+    case KEY_CR: {
+        ...
+    }
+    default: {
+        ...
+    }
+}
+```
