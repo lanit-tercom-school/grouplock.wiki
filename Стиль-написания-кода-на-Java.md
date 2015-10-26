@@ -33,10 +33,10 @@
                    double aDouble, float aFloat, string aString);
     // неправильно
     int lotsOfArgs(int anInteger, long aLong, short aShort, double aDouble, float aFloat, string aString);
-    ```
+```
 2. 
     В сложных выражениях размещайте каждое условие на отдельной строке.
-    ```Java
+```Java
     // правильно
     if ((('0' <= inChar) && (inChar <= '9'))
      || (('а' <= inChar) && (inChar <= 'z'))
@@ -48,7 +48,7 @@
     if ((('0' <= inChar) && (inChar <= '9')) || (( 'а' <= inChar) && (inChar <= 'z')) || (( 'A' <=  inСhar) && (inСhar <= 'Z'))) {
         /* .... */
     }
-    ```
+```
 3. Всегда располагайте один оператор на строке.
 ```Java
     // правильно
