@@ -243,6 +243,6 @@ do {
 ________________________________________________________________
 Ссылки-исходники:
 
-[[http://www.state-machine.com/doc/AN_QL_Coding_Standard.pdf]]
-[[http://google-styleguide.googlecode.com/svn/trunk/cppguide.html#Naming]]
-[[http://www.codingstandard.com/section/index/]]
+* [[http://www.state-machine.com/doc/AN_QL_Coding_Standard.pdf]]
+* [[http://google-styleguide.googlecode.com/svn/trunk/cppguide.html]]
+* [[http://www.codingstandard.com/section/index/]]
