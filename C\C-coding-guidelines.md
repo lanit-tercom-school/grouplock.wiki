@@ -63,8 +63,7 @@ while (i > 0)                        while (i > 0) {
 ```c++
 <declarator | control statement …> 
     <… declarator | control statement …> 
-    <… declarator | control statement …> 
-{
+    <… declarator | control statement …> {
     <statement>;
     …
 }
@@ -74,8 +73,7 @@ while (i > 0)                        while (i > 0) {
 if (!decode_data(&s, &data_type
                  &format, &version)
     && format != 2
-    && version != 1)
-{
+    && version != 1) {
     log("data corrupt");
 }
 ```
@@ -147,7 +145,7 @@ if (x < 0) {
     z = 25;
 }
 
-if (--cnt == 0)
+if (--cnt == 0) {
     z = 10;
     cnt = 1000;
 }
