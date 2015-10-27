@@ -27,9 +27,9 @@ class MyClass
 ```Java
 // Правильно
 int lotsOfArgs(int anInteger, long aLong, short aShort,
-               double aDouble, float aFloat, string aString);
+               double aDouble, float aFloat, String aString);
 // Неправильно
-int lotsOfArgs(int anInteger, long aLong, short aShort, double aDouble, float aFloat, string aString);
+int lotsOfArgs(int anInteger, long aLong, short aShort, double aDouble, float aFloat, String aString);
 ```
 * В сложных выражениях размещайте каждое условие на отдельной строке.
 ```Java
@@ -99,8 +99,10 @@ do {
 * Форма тернарного оператора:
 ```Java
 alpha = (aLongBooleanExpression) ? beta : gamma;
+
 alpha = (aLongBooleanExpression) ? beta
                                  : gamma;
+
 alpha = (aLongBooleanExpression)
         ? beta
         : gamma;
@@ -232,8 +234,8 @@ bool isNotFound;
 ## Объявление классов и интерфейсов
 * Все поля должны объявляться в начале класса.
 * Классы и интерфейсы должны объявляться следующим образом:
-    * Статические переменные класса в порядке `public`, `protected`, `package`, `private`
-    * Остальные переменные класса в порядке `public`, `protected`, `package`, `private`
+    * Статические переменные класса в порядке `public`, `protected`, `package-private`, `private`
+    * Остальные переменные класса в порядке `public`, `protected`, `package-private`, `private`
     * Конструкторы
     * Методы
 * Объявляйте класс как `final`, если необходимо исключить наследование данного класса.
@@ -243,9 +245,9 @@ final class MyFinalClass {
 }
 ```
 
-## Объявление методов
+## Объявление методов  
 * Модификаторы метода должны идти в следующем порядке:  
-    `<access> static abstract synchronized <unusual> final native`.
+    `<access> static abstract synchronized transient final native`.
 ```Java
 // Правильно
 public static double square(double a);
@@ -253,9 +255,9 @@ public static double square(double a);
 // Неправильно
 static public double square(double a);
 ```
-* Объявляйте переменную или аргумент метода как `final`, если она (он) не должна (не должен) подвергаться изменениям.
+* Объявляйте метод, переменную или аргумент метода как `final`, если он(-а) не должен(-на) подвергаться изменениям.
 ```Java
-public int doStuff(final int i) {
+public final int doStuff(final int i) {
     final int myFinalVar = i * 10;
     /* body */
 }
@@ -347,4 +349,3 @@ public void overrideMe() {
    doSomething();
 }
 ```
-
