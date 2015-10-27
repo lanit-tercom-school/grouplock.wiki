@@ -30,7 +30,7 @@
 • публичных полей;  
 
 
-```
+```C#
 namespace SampleNamespace
 {
     enum SampleEnum
