@@ -2,10 +2,10 @@ Welcome to the grouplock wiki!
 
 ## Содержание:
 
-[[Android DevGuide]]
+* [[Android DevGuide]]
 
-[[Код стайл для языка Java]]
+* [[Код стайл для языка Java]]
 
-[[С# coding style]]
+* [[С# coding style]]
 
-[[Стиль написания кода на С]]
+* [[Стиль написания кода на С]]
