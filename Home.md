@@ -1,6 +1,7 @@
 Welcome to the grouplock wiki!
 
-Содержание:
+## Содержание:
+
 [[Android DevGuide]]
 
 [[Код стайл для языка Java]]
