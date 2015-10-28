@@ -7,4 +7,4 @@ Welcome to the grouplock wiki!
 
 [[С# coding style]]
 
-[[Стиль написания кода на С\С]]
+[[Стиль написания кода на С]]
