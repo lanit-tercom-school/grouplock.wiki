@@ -46,3 +46,18 @@ JPEG основан на схеме кодирования, базирующей
 
 ![Процесс сжатия по схеме JPEG](https://github.com/lanit-tercom-school/grouplock/blob/master/Attachments/file_structure/jpg_transform_struct.png?raw=true)
 
+**Особенности при шифровании**: При шифровании jpg-файлов информацию о том, зашифрован файл или нет можно хранить следующим образом:
+* EXIF тэг.
+У JPEG формата есть поддержка EXIF тэга. Данные в этом тэге хранятся парами ключ=значение. Добавляем туда какой то не стандартный ключ содержащий флаг. Программа работающая с этим тэгом, наткнувшись на этот ключ, скорей всего просто проигнорирует его и не отобразит.
+
+Литература:
+
+* EXIF [[https://ru.wikipedia.org/wiki/EXIF]]
+
+* Работаем с метаданными в файлах цифровых фотографий [[http://www.videozona.ru/photo_tests/reviews/WorkWithExif/WorkWithExif_page01.asp]] - раздел "Коротко о главном"
+
+* JPEG [[https://ru.wikipedia.org/wiki/JPEG]]
+
+* ИСТОРИЯ СОЗДАНИЯ, УСТРОЙСТВО, СТРОЕНИЕ И ПРИМЕНЕНИЕ  ГРАФИЧЕСКОГО ФОРМАТА JPEG [[http://kolpinkurs.ru/stati/jpeg.htm]]
+
+* Пример декодирования JPEG [[http://habrahabr.ru/post/102521/]]
