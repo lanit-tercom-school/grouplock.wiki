@@ -7,4 +7,4 @@
 3. Палитра (может отсутствовать) – массив, описывающий цвета, используемые в изображении
 4. Само изображение (RGB-матрица)
 
-! [Структура bmp-файла] (/Attachments/file_structure/bmp_struct.png)
+![Структура bmp-файла](/Attachments/file_structure/bmp_struct.png)
