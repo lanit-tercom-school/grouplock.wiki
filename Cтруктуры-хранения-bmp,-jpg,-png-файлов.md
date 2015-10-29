@@ -16,4 +16,6 @@
 
 **Литература:**
 
-[[http://habrahabr.ru/post/115673/]]
+* [[http://habrahabr.ru/post/115673/]]
+
+* [[http://habrahabr.ru/post/121878/]]
