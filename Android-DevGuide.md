@@ -77,7 +77,7 @@ Android Developer’s Guide
 ####Объявление компонентов
 
 Основная задача манифеста – это информировать систему о компонентах приложения. Например, файл манифеста может объявлять операцию следующим образом:
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest ... >
     <application android:icon="@drawable/app_icon.png" ... >
@@ -108,7 +108,7 @@ Android Developer’s Guide
 Система определяет компоненты, которые могут ответить на сообщение Intent, путем сравнения полученного сообщения Intent с фильтрами объектов Intent, указанными в файле манифеста других приложений, имеющихся на устройстве.
 При объявлении операции в манифесте своего приложения по желанию можно указать фильтры объектов Intent, которые указывают возможности операции, с тем чтобы она могла реагировать на сообщения Intent от других приложений. Чтобы объявить фильтр Intent для своего компонента, необходимо добавить элемент ```<intent-filter>``` в качестве дочернего для элемента объявления компонента.
 Например, если вы создали приложение для работы с электронной почтой с операцией составления нового сообщения, вы можете объявить фильтр для ответа на сообщения Intent типа "send" (для отправки нового сообщения электронной почты) следующим образом:
-```
+```xml
 <manifest ... >
     ...
     <application ... >
@@ -160,10 +160,10 @@ Android поддерживает разные квалификаторы для 
 > - [О чем стоит помнить][5]
 > - [Ускорение работы приложения][6]
 
- [1]:  http://habrahabr.ru/company/rambler-co/blog/266837/
-  [2]: http://habrahabr.ru/company/e-Legion/blog/267411/
-  [3]: http://www.intuit.ru/studies/courses/4462/988/lecture/14988?page=1
-  [4]: https://design.google.com/devices/
-  [5]: http://habrahabr.ru/post/263079/
-  [6]: http://habrahabr.ru/post/260609/
-  [7]:http://habrahabr.ru/post/249471/
+[1]:  http://habrahabr.ru/company/rambler-co/blog/266837/
+[2]: http://habrahabr.ru/company/e-Legion/blog/267411/
+[3]: http://www.intuit.ru/studies/courses/4462/988/lecture/14988?page=1
+[4]: https://design.google.com/devices/
+[5]: http://habrahabr.ru/post/263079/
+[6]: http://habrahabr.ru/post/260609/
+[7]:http://habrahabr.ru/post/249471/
