@@ -1,5 +1,3 @@
-Welcome to the grouplock wiki!
-
 ## Содержание
 
 ### Оформление кода
