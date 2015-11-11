@@ -159,11 +159,12 @@ Android поддерживает разные квалификаторы для 
 > - [Device Metrics][4]
 > - [О чем стоит помнить][5]
 > - [Ускорение работы приложения][6]
-
+> - [Подбор цветовой гаммы приложения][8]
 [1]:  http://habrahabr.ru/company/rambler-co/blog/266837/
 [2]: http://habrahabr.ru/company/e-Legion/blog/267411/
 [3]: http://www.intuit.ru/studies/courses/4462/988/lecture/14988?page=1
 [4]: https://design.google.com/devices/
 [5]: http://habrahabr.ru/post/263079/
 [6]: http://habrahabr.ru/post/260609/
-[7]:http://habrahabr.ru/post/249471/
+[7]: http://habrahabr.ru/post/249471/
+[8]: http://www.materialpalette.com/grey/deep-orange
