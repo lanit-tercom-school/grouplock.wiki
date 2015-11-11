@@ -25,3 +25,4 @@
 
 ### Разработка на Android
 * [[Android DevGuide]]
+* [[Полезные вещи для Android разработки]]
