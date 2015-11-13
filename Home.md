@@ -26,3 +26,4 @@
 ### Разработка на Android
 * [[Android DevGuide]]
 * [[Полезные вещи для Android разработки]]
+* [[Работа c QR на Android]]
