@@ -229,7 +229,7 @@ public class MainActivity extends Activity {
 
 Инициализируем сканер:
 ```Java
-scanner = new ImageScanner();
+ImageScanner scanner = new ImageScanner();
 scanner.setConfig(0, Config.X_DENSITY, 3);
 scanner.setConfig(0, Config.Y_DENSITY, 3);
 ```
