@@ -327,7 +327,7 @@ In the simplest form, you just need add a reference in each AndroidManifest <a
     <meta-data android:name="android.support.PARENT_ACTIVITY"
         android:value=".SampleParentActivity" />
 </activity>
-```Java 
+``` 
 In your Activity you should then configure the home button to display for up navigation:
 getSupportActionBar().setDisplayHomeAsUpEnabled(true);
 When the user now clicks on the home item, the user will navigate up to the parent Activity set in your AndroidManifest.
