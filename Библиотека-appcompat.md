@@ -314,7 +314,7 @@ startSupportActionMode(new ActionMode.Callback() {
     }
 });
 ```
-Similar to the Activity class, ActionBarActivity provides two methods that you can override to be notified when an action mode is started/finished from within your Activity (including attached Fragments). The methods are onSupportActionModeStarted() andonSupportActionModeFinished().
+Similar to the Activity class, ActionBarActivity provides two methods that you can override to be notified when an action mode is started/finished from within your Activity (including attached Fragments). The methods are onSupportActionModeStarted() and onSupportActionModeFinished().
 
 ### Add support for Up navigation
 Simple example
@@ -329,5 +329,7 @@ In the simplest form, you just need add a reference in each AndroidManifest <a
 </activity>
 ``` 
 In your Activity you should then configure the home button to display for up navigation:
+```Java
 getSupportActionBar().setDisplayHomeAsUpEnabled(true);
+```
 When the user now clicks on the home item, the user will navigate up to the parent Activity set in your AndroidManifest.
