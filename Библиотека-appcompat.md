@@ -176,9 +176,9 @@ Integrated support for ActionBarDrawerToggle for use with DrawerLayout.
 Backport of PopupMenu.
 ActionBarSherlock is a solid and well-tested library which has served developers very well for a long time. If you are already using it and do not currently require any of the above then there is no need to migrate.
 If you are ready to get started with ActionBarCompat, the sections below take you through the process.
-1. Add ActionBarCompat as a project dependency
+### Add ActionBarCompat as a project dependency
 ActionBarCompat is distributed as both a Gradle artifact and a library project. See Setting Up the Support Library for more information.
-2. Update your style resources
+### Update your style resources
 The first thing to update are your Activity themes so they use a Theme.AppCompat theme. If you're currently using one of theTheme.Holo themes then just replace this with the related Theme.AppCompat theme. For instance if you have the following in yourAndroidManifest.xml:
 ```Java 
 <activity
@@ -238,7 +238,7 @@ You would then need add the following into the values folder:
     <item name="backgroundSplit">@drawable/ab_custom_bottom_solid_styled</item>
 </style>
 ```
-3. Modify Menu resources
+### Modify Menu resources
 As with the standard Action Bar in Android 3.0 and later versions, action items are added via the options menu. The difference with ActionBarCompat is that you need to modify your Menu resource files so that any action item attributes come from ActionBarCompat's XML namespace.
 In the example below you can see that a new "yourapp" namespace has been added to the menu element, with the showAsAction andactionProviderClass attributes being provided from this namespace. You should also do this for the other action item attributes (actionLayout and actionViewClass) if you use them.
 ```Java 
@@ -253,10 +253,10 @@ In the example below you can see that a new "yourapp" namespace has been added t
     ...
 </menu>
 ```
-4. Extend Activity classes from ActionBarCompat
+### Extend Activity classes from ActionBarCompat
 ActionBarCompat contains one Activity class which all of your Activity classes should extend: ActionBarActivity.
 This class itself extends from FragmentActivity so you can continue to use Fragments in your application. There is not a ActionBarCompat Fragment class that you need to extend, so you should continue using android.support.v4.Fragment as the base class for your Fragments.
-5. Add Menu callbacks
+### Add Menu callbacks
 To display items on the Action Bar, you need to populate it by overriding onCreateOptionsMenu() and populating the Menu object. The best way to do this is by inflating a menu resource. If you need to call any MenuItem methods introduced in API level 11 or later, you need to call the shim for that method in MenuItemCompat instead. Here's an example:
 ```Java 
 @Override
@@ -274,9 +274,10 @@ public boolean onCreateOptionsMenu(Menu menu) {
     return super.onCreateOptionsMenu(menu);
 }
 ```
-6. Retrieve the Action Bar
+
+### Retrieve the Action Bar
 ActionBarCompat contains it’s own ActionBar class, and to retrieve the Action Bar attached to your activity you callgetSupportActionBar(). The API exposed by the compatibility class mirrors that of the framework ActionBar class, allowing you to alter the navigation, show/hide it, and change how it display it’s contents.
-7. Add ActionMode callbacks
+### Add ActionMode callbacks
 To start an action mode from your ActionBarActivity simply call startSupportActionMode(), providing a callback similar to how you would with the native action mode. The following example shows how to start an action mode, inflate a menu resource and react to user’s selection:
 ```Java 
 startSupportActionMode(new ActionMode.Callback() {
@@ -314,8 +315,10 @@ startSupportActionMode(new ActionMode.Callback() {
 });
 ```
 Similar to the Activity class, ActionBarActivity provides two methods that you can override to be notified when an action mode is started/finished from within your Activity (including attached Fragments). The methods are onSupportActionModeStarted() andonSupportActionModeFinished().
-8. Add support for Up navigation
+
+### Add support for Up navigation
 Simple example
+
 Up navigation support is built into ActionBarCompat and is similar to that provided in the Android framework in Android 4.1 and higher.
 In the simplest form, you just need add a reference in each AndroidManifest <activity> element to its logical parent activity. This is done by adding a metadata element to the <activity> element. You should also set the android:parentActivityName attribute for explicit Android 4.1 support, although this is not strictly necessary for ActionBarCompat:
 ```Java 
