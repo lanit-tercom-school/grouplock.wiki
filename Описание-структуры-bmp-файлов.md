@@ -53,3 +53,5 @@ BITMAPINFO в файле идёт сразу за BITMAPFILEHEADER. Адрес �
 
 Существующие программы для шифрования bmp:
 http://gold-free.ru/soft/graph/coding.php
+
+Ссылка на источник: https://ru.wikipedia.org/wiki/BMP
