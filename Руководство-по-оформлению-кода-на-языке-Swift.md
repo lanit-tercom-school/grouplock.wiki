@@ -1,4 +1,4 @@
-# Руководство по оформлению кода на языке Swift. 
+# Руководство по оформлению кода на языке Swift
 Версия [raywenderlich.com](https://github.com/raywenderlich/swift-style-guide) в переводе на русский язык.
 
 ## Содержание
@@ -95,7 +95,7 @@ enum Shape {
 
 Если сомневаемся, смотрим, как Xcode описывает метод в выпрыгивающем меню (jump bar) – наше руководство соответствует этим описаниям.
 
-![](https://pp.vk.me/c631118/v631118087/1dd87/OsqtV52FOEo.jpg)
+![](https://github.com/lanit-tercom-school/grouplock/blob/master/Images/Swift%20Style%20Guide/xcode-jumpbar.png)
 
 ### Префиксы принадлежности к модулю
 
@@ -110,9 +110,9 @@ let myClass = MyModule.UsefulClass()
 ## Пробелы и табуляция
 * Делаем отступы, используя 4 пробела, а не табуляцию. Убедитесь, что эти параметры в настройках Xcode установлены по умолчанию:
 
-![](https://pp.vk.me/c631118/v631118087/1da73/Jw-6MbiAvH4.jpg)
+![](https://github.com/lanit-tercom-school/grouplock/blob/master/Images/Swift%20Style%20Guide/indentation.png)
   
-![](https://pp.vk.me/c631118/v631118087/1da7d/A-ryvjvsVjo.jpg)
+![](https://github.com/lanit-tercom-school/grouplock/blob/master/Images/Swift%20Style%20Guide/project_settings.png)
 
 * Скобки метода и другие скобки (`if`/`else`/`switch`/`while` etc.) всегда открываем на той же строке, что и название метода/оператора, но закрываем всегда на отдельной новой строке. 
 * Подсказка: Чтоб автоматически перерасставить отступы, выделите часть кода (или выделите весь код, воспользовавшись сочетанием клавиш ⌘A) и затем воспользуйтесь сочетанием клавиш Control-I (или Editor\Structure\Re-Indent в меню).
