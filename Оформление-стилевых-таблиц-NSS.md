@@ -153,11 +153,24 @@ NUISettings.setGlobalExclusions(["ABMemberCell", "ABMultiCell"])
 
 ### Модификация NSS в режиме реального времени
 
-Оформление приложения можно менять прямо во время его выполнения в симуляторе. Для этого _перед_ инициализацией `NUISettings` в `AppDelegate` следует добавить такую строчку (заменив `"/path/to/Style.nss"` _абсолютным_ путём к NSS-файлу, например, `/Users/myusername/projects/ios/MyApp/Style.nss`):
+Оформление приложения можно менять прямо во время его выполнения в симуляторе. Для этого _перед_ инициализацией `NUISettings` в `AppDelegate` следует добавить такую строчку:
 
 ```swift
-NUISettings.setAutoUpdatePath("/path/to/Style.nss")
+#if DEBUG
+    if let projectDirectory = NSProcessInfo().environment["PROJECT_DIR"] {
+        print("\(projectDirectory)")
+        NUISettings.setAutoUpdatePath("\(projectDirectory)/GroupLock/UI.nss")
+    }
+#endif
 ```
+Однако это не будет работать, пока мы не зададим специальную переменную. Для этого нужно открыть настройки схемы:
+
+![](https://github.com/lanit-tercom-school/grouplock/blob/master/Images/NSS/edit_scheme.png)
+
+Зададим **Build** на вкладке **Arguments** новую environment variable с именем `PROJECT_DIR` и значением `$PROJECT_DIR`:
+
+![](https://github.com/lanit-tercom-school/grouplock/blob/master/Images/NSS/env_vars.png)
+
 
 Теперь, если изменить и сохранить NSS-файл, изменения мгновенно вступят в силу*. 
 
