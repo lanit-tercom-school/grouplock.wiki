@@ -480,7 +480,7 @@ See SegmentedControl
 *UITableViewCell*
 
 * tint-color *(Color)*
-* **background-color _(Color)_ **
+* **background-color _(Color)_**
 * background-color-top/background-color-bottom *(Gradient)*
 * background-color-selected *(Color)*
 * background-color-top-selected/background-color-bottom-selected *(Gradient)*
