@@ -286,6 +286,7 @@ if let projectDirectory = NSProcessInfo().environment["PROJECT_DIR"] {
 * text-shadow-color-selected-highlighted *(Color)*
 * text-shadow-offset *(Offset)*
 * text-transform *(TextTransform)*
+* **tint-color _(Color)_**
 * title-insets *(Box)*
 * width *(Number)*
 
