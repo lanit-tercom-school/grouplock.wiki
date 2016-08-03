@@ -56,3 +56,4 @@
 ##Прочее
 1. [Утечки памяти](Memory Leaks)
 2. [Базовые цвета](Базовые цвета)
+3. [Clean Architecture](Clean Architecture)
